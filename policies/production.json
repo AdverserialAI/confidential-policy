@@ -29,7 +29,7 @@
     "provenance": "github-attestation"
   },
   "release_manifest": "/releases/attest-proxy-v0.1.0-rc.33.json",
-  "deployment_configuration_digest": "sha256:96ba75d8d59d93069da02661e2e6078f82b4cd7d2745a5b8b528057809831da4",
+  "deployment_configuration_digest": "sha256:6d4c5b7bc16753dc7daec6af6c44aee5b8d9a854c70a660f2efb77a3ed268093",
   "runtime_image_digest": "sha256:b4f09a2ccbcfcc262d49600c3cd7f8581a793ea7d104947257b6a95500953b90",
   "model_artifact_digest": "sha256:bd18db14b7f1e98b93401d194d62c7e3b6282c7751ae1a9d523079b03e84c90e",
   "tls_spki_sha256": "sha256:sG2necy2fO2FF9K6Uivb7mEp43Arjd9q4X5yR-Ac2rI",
@@ -47,14 +47,14 @@
   },
   "proxy_version": "v0.1.0-rc.33",
   "policy_id": "adverserial-policy/cyberseek",
-  "published_at": "2026-11-24T18:43:37.000Z",
+  "published_at": "2026-12-12T07:49:18.000Z",
   "tdx": {
     "mrtd": "83baf004a06c83f6371d4d9e19c8bb1ead734ba7696e56d6b52271011394a6f24efecc27af3b5c1da41594dbfa706e97",
     "rtmr0": "d8f547a53863772b1a8b64f6b9ae70ad98549fbb44628d2f07c8ed6f883ce6288611538b27dac0eb5baa216a4154a8bd",
     "rtmr1": "2f72a4db2f7de90adeabe55607b0c1cf209fc243bc773f5862d1b00d3bb198e835e99d502e90a24005f0d1368dd24f29",
     "rtmr2": "3d9910a33a26a769c5146dea31bea0d2924a7746ad09e121dabe709eddd5c647716f4d89279e0e24d8dbb93f9cdb605b",
     "app_id": "b74e3dde6292cc69bac759b22fc723a299aa8a83",
-    "compose_hash": "9c78bf82dfad3a133838f2ac87406b3fe1c9d875d8a4d5fbe04e9f34d7d3b820",
+    "compose_hash": "697752049376de7693ee941e147a0224a70449ba5d44e0c2728d6709265dcff7",
     "os_image_hash": "4771a29e03e93f0e2d5e37174cd8bb1112942c9689deb36b16c5df9e183d8623"
   },
   "freshness": {
