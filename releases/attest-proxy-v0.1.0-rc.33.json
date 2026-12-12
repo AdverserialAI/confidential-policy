@@ -39,8 +39,8 @@
   ],
   "policy_ref": "/policies/production.json",
   "deployment": {
-    "runtime_reported_compose_digest": "sha256:96ba75d8d59d93069da02661e2e6078f82b4cd7d2745a5b8b528057809831da4",
-    "boot_compose_hash": "9c78bf82dfad3a133838f2ac87406b3fe1c9d875d8a4d5fbe04e9f34d7d3b820",
+    "runtime_reported_compose_digest": "sha256:6d4c5b7bc16753dc7daec6af6c44aee5b8d9a854c70a660f2efb77a3ed268093",
+    "boot_compose_hash": "697752049376de7693ee941e147a0224a70449ba5d44e0c2728d6709265dcff7",
     "os_image_hash": "4771a29e03e93f0e2d5e37174cd8bb1112942c9689deb36b16c5df9e183d8623",
     "verified_at": null
   },
