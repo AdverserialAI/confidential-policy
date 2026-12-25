@@ -41,7 +41,7 @@
   "deployment": {
     "runtime_reported_compose_digest": "sha256:6d4c5b7bc16753dc7daec6af6c44aee5b8d9a854c70a660f2efb77a3ed268093",
     "boot_compose_hash": "697752049376de7693ee941e147a0224a70449ba5d44e0c2728d6709265dcff7",
-    "os_image_hash": "4771a29e03e93f0e2d5e37174cd8bb1112942c9689deb36b16c5df9e183d8623",
+    "os_image_hash": "e6cd2f2dad00b90830f6e4b647d98056e580590adbf70b3449830c6e69de7ca5",
     "verified_at": null
   },
   "activation_missing": []
