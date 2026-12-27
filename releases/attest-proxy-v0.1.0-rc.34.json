@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/release-manifest.schema.json",
+  "version": 1,
+  "status": "active",
+  "release": "v0.1.0-rc.34",
+  "published_at": "2026-12-27T12:31:02.000Z",
+  "source": {
+    "repository": "https://github.com/AdverserialAI/attest-proxy",
+    "commit": "7020f5cb8deb94a85eccc7013f936532f95eb055",
+    "tag": "v0.1.0-rc.34"
+  },
+  "artifacts": [
+    {
+      "name": "attest-proxy",
+      "image": "ghcr.io/adverserialai/attest-proxy@sha256:a66b0440a1fe006a4b2fdada7c4dc767ea0b2b86faa05e09840e5feda8640e0a",
+      "github_actions_run": "https://github.com/AdverserialAI/attest-proxy/actions/runs/52107746517",
+      "provenance": "github-attestation",
+      "sbom": "spdx",
+      "provenance_verification_command": "gh attestation verify oci://ghcr.io/adverserialai/attest-proxy@sha256:a66b0440a1fe006a4b2fdada7c4dc767ea0b2b86faa05e09840e5feda8640e0a --repo AdverserialAI/attest-proxy"
+    },
+    {
+      "name": "gpu-evidence-collector",
+      "image": "ghcr.io/adverserialai/gpu-evidence-collector@sha256:88484069fde3c53f054b7d02645ab075166a24c0a43c2006723f148941967f06",
+      "github_actions_run": "https://github.com/AdverserialAI/attest-proxy/actions/runs/40604451903",
+      "provenance": "github-attestation",
+      "sbom": "spdx",
+      "provenance_verification_command": "gh attestation verify oci://ghcr.io/adverserialai/gpu-evidence-collector@sha256:88484069fde3c53f054b7d02645ab075166a24c0a43c2006723f148941967f06 --repo AdverserialAI/attest-proxy",
+      "note": "Unchanged from v0.1.0-rc.30; the deployment keeps this image digest."
+    },
+    {
+      "name": "model-measurer",
+      "image": "ghcr.io/adverserialai/model-measurer@sha256:5f5f0653a7f75a1414a68a0e063ba7fb628f225cfb81e3a21512c206c7f4ad82",
+      "github_actions_run": "https://github.com/AdverserialAI/attest-proxy/actions/runs/40604451903",
+      "provenance": "github-attestation",
+      "sbom": "spdx",
+      "provenance_verification_command": "gh attestation verify oci://ghcr.io/adverserialai/model-measurer@sha256:5f5f0653a7f75a1414a68a0e063ba7fb628f225cfb81e3a21512c206c7f4ad82 --repo AdverserialAI/attest-proxy",
+      "note": "Unchanged from v0.1.0-rc.30; the deployment keeps this image digest."
+    }
+  ],
+  "policy_ref": "/policies/production.json",
+  "deployment": {
+    "runtime_reported_compose_digest": "sha256:beaf0eb69fc24ef6ad58f32bd01ad447d584a925ab364883cc7fe1e4f3a4f853",
+    "boot_compose_hash": "fbadc61bb8aef922f7a2f3ff020f831172f568bb0d268ccaacd7cbab334664bb",
+    "os_image_hash": "e6cd2f2dad00b90830f6e4b647d98056e580590adbf70b3449830c6e69de7ca5",
+    "verified_at": null
+  },
+  "activation_missing": []
+}

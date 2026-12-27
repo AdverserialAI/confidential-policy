@@ -28,7 +28,7 @@
     "source_repository": "https://github.com/AdverserialAI/attest-proxy",
     "provenance": "github-attestation"
   },
-  "release_manifest": "/releases/attest-proxy-v0.1.0-rc.33.json",
+  "release_manifest": "/releases/attest-proxy-v0.1.0-rc.34.json",
   "deployment_configuration_digest": "sha256:beaf0eb69fc24ef6ad58f32bd01ad447d584a925ab364883cc7fe1e4f3a4f853",
   "runtime_image_digest": "sha256:beaf0eb69fc24ef6ad58f32bd01ad447d584a925ab364883cc7fe1e4f3a4f853",
   "model_artifact_digest": "sha256:42b22a6e87090ea76b25f1b12e0d8ac3113609851161ba4883c7038f30327ad7",
@@ -45,9 +45,9 @@
       "alg": "ES256"
     }
   },
-  "proxy_version": "v0.1.0-rc.33",
+  "proxy_version": "v0.1.0-rc.34",
   "policy_id": "adverserial-policy/cyberseek",
-  "published_at": "2026-12-27T12:24:58.000Z",
+  "published_at": "2026-12-27T12:29:41.000Z",
   "tdx": {
     "mrtd": "2a674327c50218dba880066b349b8d559d749ed68dce33fd651c184a877d084b07a9e583767a7ad5da13ed91deec2b70",
     "rtmr0": "68102e7b524af310f7b7d426ce75481e36c40f5d513a9009c046e9d37e31551f0134d954b496a3357fd61d03f07ffe96",
