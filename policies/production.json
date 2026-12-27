@@ -10,7 +10,7 @@
     "gpu_attestation": [
       "nvidia-cc"
     ],
-    "minimum_gpu_count": 8
+    "minimum_gpu_count": 2
   },
   "required_bindings": [
     "fresh_client_nonce",
@@ -29,32 +29,32 @@
     "provenance": "github-attestation"
   },
   "release_manifest": "/releases/attest-proxy-v0.1.0-rc.33.json",
-  "deployment_configuration_digest": "sha256:6d4c5b7bc16753dc7daec6af6c44aee5b8d9a854c70a660f2efb77a3ed268093",
-  "runtime_image_digest": "sha256:b4f09a2ccbcfcc262d49600c3cd7f8581a793ea7d104947257b6a95500953b90",
-  "model_artifact_digest": "sha256:bd18db14b7f1e98b93401d194d62c7e3b6282c7751ae1a9d523079b03e84c90e",
-  "tls_spki_sha256": "sha256:sG2necy2fO2FF9K6Uivb7mEp43Arjd9q4X5yR-Ac2rI",
-  "description": "DeepSeek-V4.1-Flash with category-selective cyber abliteration, non-cyber safety restoration, and identity tuning.",
+  "deployment_configuration_digest": "sha256:ddc67fd1cd2089dacb50348ed70b053b4a530d179838a4ab6dbbab5120370156",
+  "runtime_image_digest": "sha256:ddc67fd1cd2089dacb50348ed70b053b4a530d179838a4ab6dbbab5120370156",
+  "model_artifact_digest": "sha256:42b22a6e87090ea76b25f1b12e0d8ac3113609851161ba4883c7038f30327ad7",
+  "tls_spki_sha256": "sha256:yvdE3Pldc4r0AbKfU5EoNqK5HWuCyI8C6iaogWCoPZw",
+  "description": "Adverserial Confidential Inference (CyberSeek, CyberGLM, CyberKimi) running inside hardware-verified Intel TDX and NVIDIA Confidential Computing enclaves.",
   "receipt_keys": {
-    "lsfakkya9o5p_e92fa8iLOZekwqsZzTJFwG839GXnLQ": {
+    "dnsD-vFPOAzfNQOHYrRYyd2u6Eh6xafnJQ5Y32jcwWQ": {
       "crv": "P-256",
-      "kid": "lsfakkya9o5p_e92fa8iLOZekwqsZzTJFwG839GXnLQ",
+      "kid": "dnsD-vFPOAzfNQOHYrRYyd2u6Eh6xafnJQ5Y32jcwWQ",
       "kty": "EC",
-      "x": "CdTO7qIlUJb_OSArpwvjC4anHSzWiBEihCUPblv6FQI",
-      "y": "ZI33qb89rrjMDJuIfkhai11g099_Aj1vY6-IJVsuDmo",
+      "x": "p36iYauK0jD5uAF1eJ066q5Cm8tEDxcyZw8-R0KkjDA",
+      "y": "VTUpuoeuGldVGTHNGiwAFxIvc_WrbKI2q5CBiOzY81Q",
       "use": "sig",
       "alg": "ES256"
     }
   },
   "proxy_version": "v0.1.0-rc.33",
   "policy_id": "adverserial-policy/cyberseek",
-  "published_at": "2026-12-25T12:04:47.000Z",
+  "published_at": "2026-12-27T05:55:00.000Z",
   "tdx": {
-    "mrtd": "83baf004a06c83f6371d4d9e19c8bb1ead734ba7696e56d6b52271011394a6f24efecc27af3b5c1da41594dbfa706e97",
-    "rtmr0": "d8f547a53863772b1a8b64f6b9ae70ad98549fbb44628d2f07c8ed6f883ce6288611538b27dac0eb5baa216a4154a8bd",
+    "mrtd": "2a674327c50218dba880066b349b8d559d749ed68dce33fd651c184a877d084b07a9e583767a7ad5da13ed91deec2b70",
+    "rtmr0": "68102e7b524af310f7b7d426ce75481e36c40f5d513a9009c046e9d37e31551f0134d954b496a3357fd61d03f07ffe96",
     "rtmr1": "21d36d7a206505748362d8d6621add7d1ffd286f9f0621a9186f78f4cf83d7534453349f8ba88e4855e43c083628c33a",
     "rtmr2": "d234c5ee806a40c0290470f72eba805ef56d002a03b671b663370d9567a4fde7e0e9b16860a12bf4c5bbafa75f5a85a6",
-    "app_id": "b74e3dde6292cc69bac759b22fc723a299aa8a83",
-    "compose_hash": "697752049376de7693ee941e147a0224a70449ba5d44e0c2728d6709265dcff7",
+    "app_id": "5000ed44ddd89ccf6d54225783ba87270df81d1f",
+    "compose_hash": "542f0604eebfd07f0189c864181dff16cb9083f9e165d22e489b0b0a120c047e",
     "os_image_hash": "e6cd2f2dad00b90830f6e4b647d98056e580590adbf70b3449830c6e69de7ca5"
   },
   "freshness": {
@@ -75,10 +75,12 @@
   },
   "verifier": {
     "allowed_envs": [
-      "HF_TOKEN",
       "CLOUDFLARE_API_TOKEN",
-      "NV_ATTESTATION_SERVICE_KEY",
-      "METER_INGRESS_SHARED_SECRET"
+      "METER_INGRESS_SHARED_SECRET",
+      "PHALA_PAYG_KEY",
+      "PHALA_SUB_KEY",
+      "GHCR_PULL_USER",
+      "GHCR_PULL_TOKEN"
     ],
     "keys_origin": "enclave-generated",
     "key_attestation": "/.well-known/adverserial-key-attestation"
