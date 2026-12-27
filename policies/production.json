@@ -3,6 +3,11 @@
   "version": 2,
   "status": "active",
   "model_id": "adverserial/cyberseek",
+  "attested_models": [
+    "adverserial/cyberseek",
+    "adverserial/cyberglm",
+    "adverserial/cyberkimi"
+  ],
   "allowed_runtime": {
     "tee": [
       "intel-tdx"
@@ -47,7 +52,7 @@
   },
   "proxy_version": "v0.1.0-rc.34",
   "policy_id": "adverserial-policy/cyberseek",
-  "published_at": "2026-12-27T14:51:58.000Z",
+  "published_at": "2026-12-27T17:08:45.000Z",
   "tdx": {
     "mrtd": "2a674327c50218dba880066b349b8d559d749ed68dce33fd651c184a877d084b07a9e583767a7ad5da13ed91deec2b70",
     "rtmr0": "68102e7b524af310f7b7d426ce75481e36c40f5d513a9009c046e9d37e31551f0134d954b496a3357fd61d03f07ffe96",
