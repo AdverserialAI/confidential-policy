@@ -47,7 +47,7 @@
   },
   "proxy_version": "v0.1.0-rc.33",
   "policy_id": "adverserial-policy/cyberseek",
-  "published_at": "2026-12-27T07:03:44.622Z",
+  "published_at": "2026-12-27T07:57:10.000Z",
   "tdx": {
     "mrtd": "2a674327c50218dba880066b349b8d559d749ed68dce33fd651c184a877d084b07a9e583767a7ad5da13ed91deec2b70",
     "rtmr0": "68102e7b524af310f7b7d426ce75481e36c40f5d513a9009c046e9d37e31551f0134d954b496a3357fd61d03f07ffe96",
